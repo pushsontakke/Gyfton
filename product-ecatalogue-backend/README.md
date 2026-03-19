@@ -34,8 +34,8 @@ This backend API powers a multi-tenant B2B e-commerce platform with the followin
 
 1. **Clone the repository**
 ```bash
-git clone https://code.hushboxgifting.com/hushbox/product-catalogue-backend.git
-cd product-catalogue-backend
+git clone https://github.com/pushsontakke/Gyfton.git
+cd Gyfton/product-ecatalogue-backend
 ```
 
 2. **Create and activate virtual environment**
@@ -225,14 +225,8 @@ python manage.py shell
 7. Configure logging and monitoring
 
 ## Support
+For issues and questions, create an issue in this repository.
 
-For issues and questions:
-- Create an issue in the repository
-- Contact the development team
-
-## License
-
-Proprietary - All rights reserved
 
 ## Project Status
 
