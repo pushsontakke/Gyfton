@@ -1,0 +1,28 @@
+# virtual environment
+backend-venv
+
+#Migrations folder
+*/migrations
+
+# environment variables files
+.env
+
+.github
+
+# Python bytecode cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#media files
+media
+
+#static files 
+staticfiles
+
+#venv
+venv-backend
+
+#vscode
+.vscode
