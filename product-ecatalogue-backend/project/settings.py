@@ -36,6 +36,7 @@ ALLOWED_HOSTS = config("ALLOWED_HOSTS", cast=Csv())
 # Application definition
 
 INSTALLED_APPS = [
+    'unfold',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -120,6 +121,13 @@ AUTH_PASSWORD_VALIDATORS = [
 
 from .local_settings import *
 
+unfold = {
+    "SITE_TITLE": "Product Gifting Platform", 
+    "SITE_HEADER": "Business Dashboard",
+    "SITE_SYMBOL": "Dashboard",
+    "SHOW_HISTORY": True,
+    "SHOW_VIEW_ON_SITE": True,
+}
 
 # Internationalization
 # https://docs.djangoproject.com/en/5.2/topics/i18n/
